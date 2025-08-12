@@ -34,7 +34,7 @@ Activate the virtual environment:
 
 - **Windows:**
   ```bash
-  .env\Scriptsctivate
+  .venv\Scripts\activate
   ```
 
 ### 3. Install the Required Libraries
