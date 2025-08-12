@@ -37,9 +37,6 @@ Activate the virtual environment:
   .env\Scriptsctivate
   ```
 
-
-  ```
-
 ### 3. Install the Required Libraries
 Install the dependencies listed in `requirements.txt` by running:
 
